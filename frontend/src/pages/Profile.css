@@ -1,0 +1,14 @@
+.profile-page { display: flex; flex-direction: column; gap: 20px; max-width: 800px; }
+.profile-hero { display: flex; align-items: center; gap: 20px; }
+.profile-avatar { width: 72px; height: 72px; flex-shrink: 0; background: var(--gradient-blue); border-radius: 20px; display: flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 700; font-family: 'Syne', sans-serif; }
+.profile-hero h3 { font-size: 20px; font-weight: 700; }
+.profile-hero p { color: var(--text-secondary); font-size: 14px; margin-top: 2px; }
+.profile-form { display: flex; flex-direction: column; gap: 16px; }
+.profile-form h4 { font-size: 15px; font-weight: 700; }
+.pref-toggles { display: flex; flex-direction: column; gap: 12px; }
+.pref-toggle-row { display: flex; justify-content: space-between; align-items: center; cursor: pointer; font-size: 14px; }
+.toggle { width: 44px; height: 24px; background: var(--border); border-radius: 12px; position: relative; transition: background 0.2s; flex-shrink: 0; }
+.toggle::after { content: ''; position: absolute; width: 18px; height: 18px; background: #fff; border-radius: 50%; top: 3px; left: 3px; transition: left 0.2s; }
+.toggle.on { background: var(--accent-blue); }
+.toggle.on::after { left: 23px; }
+.mb-4 { margin-bottom: 0; }
